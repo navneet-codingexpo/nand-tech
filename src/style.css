@@ -116,14 +116,21 @@ p {
 }
 
 .social-btn {
-  width: 30px;
-  height: 30px;
-  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  border-radius: 10%;
   display: grid;
   place-items: center;
   color: #fff;
-  font-size: 0.78rem;
-  font-weight: 700;
+  padding: 0.4em;
+  box-sizing: border-box;
+}
+
+.social-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  display: block;
 }
 
 .social-btn.facebook {
@@ -131,7 +138,7 @@ p {
 }
 
 .social-btn.x {
-  background: #111;
+  background: #000000;
 }
 
 .social-btn.youtube {
