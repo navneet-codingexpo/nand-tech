@@ -1,0 +1,274 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/pages/about-us.html",
+      "destination": "/about-us",
+      "permanent": true
+    },
+    {
+      "source": "/pages/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pages/r-and-d.html",
+      "destination": "/r-and-d",
+      "permanent": true
+    },
+    {
+      "source": "/pages/careers.html",
+      "destination": "/careers",
+      "permanent": true
+    },
+    {
+      "source": "/pages/current-openings.html",
+      "destination": "/careers/current-openings",
+      "permanent": true
+    },
+    {
+      "source": "/pages/projects-impact.html",
+      "destination": "/projects-impact",
+      "permanent": true
+    },
+    {
+      "source": "/pages/our-projects.html",
+      "destination": "/projects/our-projects",
+      "permanent": true
+    },
+    {
+      "source": "/pages/project-locations.html",
+      "destination": "/projects/locations",
+      "permanent": true
+    },
+    {
+      "source": "/pages/impact-stories.html",
+      "destination": "/projects/impact-stories",
+      "permanent": true
+    },
+    {
+      "source": "/pages/water-products.html",
+      "destination": "/products/water-products",
+      "permanent": true
+    },
+    {
+      "source": "/pages/domestic-drinking-water-solution.html",
+      "destination": "/products/water-products/domestic",
+      "permanent": true
+    },
+    {
+      "source": "/pages/domestic-alkaline-water-ionizers.html",
+      "destination": "/products/water-products/domestic/alkaline-ionizers",
+      "permanent": true
+    },
+    {
+      "source": "/pages/domestic-hydrogen-water.html",
+      "destination": "/products/water-products/domestic/hydrogen",
+      "permanent": true
+    },
+    {
+      "source": "/pages/commercial-drinking-water.html",
+      "destination": "/products/water-products/commercial",
+      "permanent": true
+    },
+    {
+      "source": "/pages/industrial-drinking-water.html",
+      "destination": "/products/water-products/industrial",
+      "permanent": true
+    },
+    {
+      "source": "/pages/water-atm.html",
+      "destination": "/products/water-atm",
+      "permanent": true
+    },
+    {
+      "source": "/pages/solar-products.html",
+      "destination": "/products/solar-products",
+      "permanent": true
+    },
+    {
+      "source": "/pages/solar-water-pumps.html",
+      "destination": "/products/solar-products/water-pumps",
+      "permanent": true
+    },
+    {
+      "source": "/pages/rooftop-solar-systems.html",
+      "destination": "/products/solar-products/rooftop",
+      "permanent": true
+    },
+    {
+      "source": "/pages/solar-ev-charging.html",
+      "destination": "/products/solar-products/ev-charging",
+      "permanent": true
+    },
+    {
+      "source": "/pages/solar-street-outdoor-lighting.html",
+      "destination": "/products/solar-products/street-lighting",
+      "permanent": true
+    },
+    {
+      "source": "/pages/solar-power-energy-storage.html",
+      "destination": "/products/solar-products/energy-storage",
+      "permanent": true
+    },
+    {
+      "source": "/pages/solar-agriculture-solutions.html",
+      "destination": "/products/solar-products/agriculture",
+      "permanent": true
+    },
+    {
+      "source": "/pages/solar-infrastructure.html",
+      "destination": "/products/solar-products/infrastructure",
+      "permanent": true
+    },
+    {
+      "source": "/pages/water-service-products.html",
+      "destination": "/products/water-service",
+      "permanent": true
+    },
+    {
+      "source": "/pages/water-chiller-systems.html",
+      "destination": "/products/water-service/chillers",
+      "permanent": true
+    },
+    {
+      "source": "/pages/insulated-water-jugs.html",
+      "destination": "/products/water-service/jugs",
+      "permanent": true
+    },
+    {
+      "source": "/pages/water-containers-cans.html",
+      "destination": "/products/water-service/containers",
+      "permanent": true
+    },
+    {
+      "source": "/pages/iot-products.html",
+      "destination": "/products/iot-products",
+      "permanent": true
+    },
+    {
+      "source": "/pages/water-infrastructure.html",
+      "destination": "/products/water-infrastructure",
+      "permanent": true
+    },
+    {
+      "source": "/pages/digital-products.html",
+      "destination": "/products/digital-products",
+      "permanent": true
+    },
+    {
+      "source": "/pages/clean-drinking-water.html",
+      "destination": "/solutions/clean-drinking-water",
+      "permanent": true
+    },
+    {
+      "source": "/pages/climate-resilient-water.html",
+      "destination": "/solutions/climate-resilient-water",
+      "permanent": true
+    },
+    {
+      "source": "/pages/smart-water-management.html",
+      "destination": "/solutions/smart-water-management",
+      "permanent": true
+    },
+    {
+      "source": "/pages/renewable-energy.html",
+      "destination": "/solutions/renewable-energy",
+      "permanent": true
+    },
+    {
+      "source": "/pages/waste-management.html",
+      "destination": "/solutions/waste-management",
+      "permanent": true
+    },
+    {
+      "source": "/pages/digital-technology.html",
+      "destination": "/solutions/digital-technology",
+      "permanent": true
+    },
+    {
+      "source": "/pages/iot-smart-devices.html",
+      "destination": "/technology/iot-smart-devices",
+      "permanent": true
+    },
+    {
+      "source": "/pages/remote-monitoring.html",
+      "destination": "/technology/remote-monitoring",
+      "permanent": true
+    },
+    {
+      "source": "/pages/automation-control.html",
+      "destination": "/technology/automation-control",
+      "permanent": true
+    },
+    {
+      "source": "/pages/ai-analytics.html",
+      "destination": "/technology/ai-analytics",
+      "permanent": true
+    },
+    {
+      "source": "/pages/nems.html",
+      "destination": "/technology/nems",
+      "permanent": true
+    },
+    {
+      "source": "/pages/aav-adopt-a-village.html",
+      "destination": "/partner-solutions/aav-adopt-a-village",
+      "permanent": true
+    },
+    {
+      "source": "/pages/aas-adopt-a-school.html",
+      "destination": "/partner-solutions/aas-adopt-a-school",
+      "permanent": true
+    },
+    {
+      "source": "/pages/aas-adopt-a-slum.html",
+      "destination": "/partner-solutions/aas-adopt-a-slum",
+      "permanent": true
+    },
+    {
+      "source": "/pages/government-programmes.html",
+      "destination": "/partner-solutions/government-programmes",
+      "permanent": true
+    },
+    {
+      "source": "/pages/channel-partner.html",
+      "destination": "/partner-program/channel-partner",
+      "permanent": true
+    },
+    {
+      "source": "/pages/dealer.html",
+      "destination": "/partner-program/dealer",
+      "permanent": true
+    },
+    {
+      "source": "/pages/franchisee.html",
+      "destination": "/partner-program/franchisee",
+      "permanent": true
+    },
+    {
+      "source": "/pages/video.html",
+      "destination": "/resources/video",
+      "permanent": true
+    },
+    {
+      "source": "/pages/blog.html",
+      "destination": "/resources/blog",
+      "permanent": true
+    },
+    {
+      "source": "/pages/brochures.html",
+      "destination": "/resources/brochures",
+      "permanent": true
+    },
+    {
+      "source": "/pages/downloads.html",
+      "destination": "/resources/downloads",
+      "permanent": true
+    }
+  ]
+}

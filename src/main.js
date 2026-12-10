@@ -1,21 +1,9 @@
 import './style.css'
+import { mountLayout } from './layout.js'
+import { initNav } from './nav.js'
 
-const menuToggle = document.querySelector('.menu-toggle')
-const navbar = document.querySelector('.navbar')
-
-menuToggle?.addEventListener('click', () => {
-  const open = navbar.classList.toggle('is-open')
-  menuToggle.setAttribute('aria-expanded', String(open))
-  menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu')
-})
-
-document.querySelectorAll('.has-submenu > button').forEach((button) => {
-  button.addEventListener('click', () => {
-    const parent = button.parentElement
-    const open = parent.classList.toggle('is-open')
-    button.setAttribute('aria-expanded', String(open))
-  })
-})
+mountLayout()
+initNav()
 
 function createDots(container, count, onSelect, activeClass = 'is-active') {
   container.innerHTML = ''
