@@ -262,7 +262,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!api/|assets/|images/|favicon|apple-touch).*)",
+      "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
