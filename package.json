@@ -1,14 +1,20 @@
 {
-  "name": "nand-tech-homepage",
-  "version": "0.0.0",
+  "name": "nand-tech",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "extract": "node scripts/extract-react-pages.mjs",
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run extract && npm run build -w client",
+    "start": "npm run start -w server",
+    "upload:images": "npm run upload:images -w server"
   },
   "devDependencies": {
-    "vite": "^8.4.0"
+    "concurrently": "^9.2.1"
   }
 }

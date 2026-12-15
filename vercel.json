@@ -1,7 +1,6 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "framework": "vite",
+  "outputDirectory": "client/dist",
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
@@ -259,6 +258,12 @@
       "source": "/pages/downloads.html",
       "destination": "/resources/downloads",
       "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|images/|favicon|apple-touch).*)",
+      "destination": "/index.html"
     }
   ]
 }
