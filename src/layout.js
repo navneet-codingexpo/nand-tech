@@ -6,6 +6,7 @@ export function getHeaderHTML(activePath = '/') {
   const slug = slugFromPath(activePath)
   const homeActive = activePath === '/' || activePath.endsWith('/index.html') ? 'active' : ''
   const aboutActive = slug === 'about-us' ? 'active' : ''
+  const careersActive = slug === 'careers' ? 'active' : ''
 
   return `
     <div class="topbar">
@@ -109,7 +110,6 @@ export function getHeaderHTML(activePath = '/') {
               <li><a href="${p('iot-smart-devices')}">IoT &amp; Smart Devices</a></li>
               <li><a href="${p('remote-monitoring')}">Remote Monitoring</a></li>
               <li><a href="${p('automation-control')}">Automation &amp; Control</a></li>
-              <li><a href="${p('ai-analytics')}">AI &amp; Analytics</a></li>
               <li><a href="${p('nems')}">NEMS</a></li>
             </ul>
           </li>
@@ -119,7 +119,6 @@ export function getHeaderHTML(activePath = '/') {
               <li><a href="${p('aav-adopt-a-village')}">AAV – Adopt a Village</a></li>
               <li><a href="${p('aas-adopt-a-school')}">AAS – Adopt a School</a></li>
               <li><a href="${p('aas-adopt-a-slum')}">AAS – Adopt a Slum</a></li>
-              <li><a href="${p('government-programmes')}">Government Programmes</a></li>
             </ul>
           </li>
           <li><a href="${p('projects-impact')}">Projects &amp; Impact</a></li>
@@ -135,18 +134,10 @@ export function getHeaderHTML(activePath = '/') {
             <button type="button" aria-expanded="false" aria-haspopup="true">Resources</button>
             <ul class="submenu">
               <li><a href="${p('video')}">Video</a></li>
-              <li><a href="${p('blog')}">Blog</a></li>
               <li><a href="${p('brochures')}">Brochures</a></li>
-              <li><a href="${p('downloads')}">Downloads</a></li>
             </ul>
           </li>
-          <li class="has-submenu">
-            <button type="button" aria-expanded="false" aria-haspopup="true">Careers</button>
-            <ul class="submenu">
-              <li><a href="${p('current-openings')}">Current Openings</a></li>
-              <li><a href="${p('contact')}">Apply Now</a></li>
-            </ul>
-          </li>
+          <li><a class="${careersActive}" href="${p('careers')}">Careers</a></li>
           <li><a href="${p('contact')}">Contact Us</a></li>
         </ul>
       </div>

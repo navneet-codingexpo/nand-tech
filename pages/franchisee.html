@@ -411,6 +411,7 @@
             <div class="fr-actions">
               <button class="btn btn-green" type="submit">Submit Franchise Enquiry</button>
               <p class="fr-disclaimer">
+                Submitting opens WhatsApp so you can send this franchise enquiry to our team.
                 Submitting an enquiry does not constitute franchise approval,
                 allotment, a financial commitment or a guarantee of business returns.
                 The opportunity and requirements will be discussed after initial assessment.
@@ -451,5 +452,70 @@
 
     <div id="site-footer"></div>
     <script type="module" src="/src/page.js"></script>
+    <script type="module">
+      const form = document.querySelector('.fr-form')
+      const WHATSAPP_NUMBER = '917303095509'
+
+      const choice = (name) => {
+        const input = form.querySelector(`input[name="${name}"]:checked`)
+        if (!input) return ''
+        const label = input.closest('label')
+        if (!label) return input.value
+        return label.textContent.replace(/\s+/g, ' ').trim()
+      }
+
+      const addLine = (lines, label, value) => {
+        const text = String(value ?? '').trim()
+        if (text) lines.push(`${label}: ${text}`)
+      }
+
+      form?.addEventListener('submit', (event) => {
+        event.preventDefault()
+        const data = new FormData(form)
+        const lines = [
+          'Hello NATPL, I would like to apply for a JALMITRA franchise.',
+          '',
+          'Personal & Contact Details',
+        ]
+
+        addLine(lines, 'Full Name', data.get('full_name'))
+        addLine(lines, 'Mobile Number', data.get('mobile'))
+        addLine(lines, 'Alternate Mobile Number', data.get('alt_mobile'))
+        addLine(lines, 'Email Address', data.get('email'))
+
+        lines.push('', 'Proposed Business Location')
+        addLine(lines, 'Village / Locality', data.get('village'))
+        addLine(lines, 'City / Town', data.get('city'))
+        addLine(lines, 'District', data.get('district'))
+        addLine(lines, 'State', data.get('state'))
+        addLine(lines, 'PIN Code', data.get('pincode'))
+
+        lines.push('', 'Infrastructure Availability')
+        addLine(lines, 'Suitable location for a JALMITRA Kendra', choice('location_status'))
+        addLine(lines, 'Space for equipment and infrastructure', choice('equipment_space'))
+        addLine(lines, 'Raw water source', choice('water_source'))
+        addLine(lines, 'Electricity connection', choice('electricity'))
+        addLine(lines, 'Accessible to local customers', choice('accessible'))
+
+        lines.push('', 'Investment & Business Readiness')
+        addLine(lines, 'Investment budget', choice('budget'))
+        addLine(lines, 'How the investment will be arranged', choice('investment_source'))
+        addLine(lines, 'When you would like to start', choice('start_timeline'))
+        addLine(lines, 'Business or entrepreneurial experience', choice('experience'))
+
+        lines.push('', 'Business Interest')
+        addLine(lines, 'Opportunity of interest', choice('interest'))
+        addLine(lines, 'Estimated local demand', choice('demand'))
+        addLine(lines, 'Additional information', data.get('additional_info'))
+
+        lines.push(
+          '',
+          'Consent: I confirm the information is accurate and agree to be contacted by NAND ADVANCED TECHNOLOGIES PVT LTD.',
+        )
+
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`
+        window.location.assign(url)
+      })
+    </script>
   </body>
 </html>

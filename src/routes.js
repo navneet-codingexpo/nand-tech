@@ -8,7 +8,6 @@ export const routes = {
   contact: '/contact',
   'r-and-d': '/r-and-d',
   careers: '/careers',
-  'current-openings': '/careers/current-openings',
 
   // Projects
   'projects-impact': '/projects-impact',
@@ -52,14 +51,12 @@ export const routes = {
   'iot-smart-devices': '/technology/iot-smart-devices',
   'remote-monitoring': '/technology/remote-monitoring',
   'automation-control': '/technology/automation-control',
-  'ai-analytics': '/technology/ai-analytics',
   nems: '/technology/nems',
 
   // Partner Solutions
   'aav-adopt-a-village': '/partner-solutions/aav-adopt-a-village',
   'aas-adopt-a-school': '/partner-solutions/aas-adopt-a-school',
   'aas-adopt-a-slum': '/partner-solutions/aas-adopt-a-slum',
-  'government-programmes': '/partner-solutions/government-programmes',
 
   // Partner Program
   'channel-partner': '/partner-program/channel-partner',
@@ -68,7 +65,6 @@ export const routes = {
 
   // Resources
   video: '/resources/video',
-  blog: '/resources/blog',
   brochures: '/resources/brochures',
   downloads: '/resources/downloads',
 }

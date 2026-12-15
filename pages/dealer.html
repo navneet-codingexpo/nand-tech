@@ -6,51 +6,663 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Dealer opportunities for distributing NATPL products and service offerings." />
+    <meta
+      name="description"
+      content="Apply for a Nand Tech dealership. Share your business, territory, and products. GST details and documents can be requested after an initial discussion."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <title>Dealer | Nand Advanced Technologies</title>
+    <title>Apply for a Dealership | Nand Advanced Technologies</title>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <div id="site-header"></div>
 
-    <main id="main">
-      <section class="page-hero">
+    <main id="main" class="dl-page">
+      <section class="dl-hero">
         <div class="container">
-          <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/">Home</a>
-            <span>/</span>
-            <span>Partner Program</span>
-            <span>/</span>
-            <span>Dealer</span>
-          </nav>
-          <p class="pill-label">Partner Program</p>
-          <h1>Dealer</h1>
-          <p class="lead">Dealer opportunities for distributing NATPL products and service offerings.</p>
+          <p class="dl-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M3 9.5 12 3l9 6.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path>
+            </svg>
+            Partner Program
+          </p>
+          <h1>Become a <span>Nand Tech Dealer</span></h1>
+          <p class="dl-lead">
+            The first enquiry is simple. Tell us who you are and where you want
+            to sell. GST details or business documents can be requested after an
+            initial discussion.
+          </p>
         </div>
       </section>
 
-      <section class="page-content">
-        <div class="container">
-          <div class="page-panel">
-            <p>
-              This page is a scaffold for <strong>Dealer</strong>. Detailed
-              product specifications, galleries, and case studies can be added here
-              next while the shared navigation and footer stay consistent across the site.
-            </p>
-            
-          <a class="btn btn-navy" href="/contact">Contact Us →</a>
-          </div>
+      <section class="dl-section" aria-labelledby="dl-form-title">
+        <div class="container dl-layout">
+          <form class="dl-form" id="dealer-form" action="#" method="post" novalidate>
+            <div class="dl-form-head">
+              <p class="dl-kicker">Dealer registration</p>
+              <h2 id="dl-form-title">Apply for a dealership</h2>
+              <p>Fields marked with an asterisk (*) are required.</p>
+            </div>
+
+            <p class="dl-alert" id="dl-form-alert" role="alert" hidden></p>
+
+            <fieldset class="dl-block">
+              <legend>Your details</legend>
+              <div class="dl-grid">
+                <div class="dl-field">
+                  <label for="dl-full-name">
+                    Full name <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-full-name"
+                    name="full_name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Your full name"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-full-name-error"
+                  />
+                  <p class="dl-error" id="dl-full-name-error" hidden></p>
+                </div>
+
+                <div class="dl-field">
+                  <label for="dl-business-name">
+                    Business name <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-business-name"
+                    name="business_name"
+                    type="text"
+                    autocomplete="organization"
+                    placeholder="Registered or trade name"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-business-name-error"
+                  />
+                  <p class="dl-error" id="dl-business-name-error" hidden></p>
+                </div>
+
+                <div class="dl-field">
+                  <label for="dl-mobile">
+                    Mobile number or WhatsApp number <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-mobile"
+                    name="mobile"
+                    type="tel"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    placeholder="+91 98765 43210"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-mobile-error"
+                  />
+                  <p class="dl-error" id="dl-mobile-error" hidden></p>
+                </div>
+
+                <div class="dl-field">
+                  <label for="dl-email">
+                    Business email address <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    inputmode="email"
+                    spellcheck="false"
+                    placeholder="name@company.com"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-email-error"
+                  />
+                  <p class="dl-error" id="dl-email-error" hidden></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="dl-block">
+              <legend>Business location</legend>
+              <div class="dl-grid">
+                <div class="dl-field dl-span">
+                  <label for="dl-address">
+                    Full address <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-address"
+                    name="address"
+                    type="text"
+                    autocomplete="street-address"
+                    placeholder="Street, building, and area"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-address-error"
+                  />
+                  <p class="dl-error" id="dl-address-error" hidden></p>
+                </div>
+
+                <div class="dl-field">
+                  <label for="dl-city">
+                    City <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-city"
+                    name="city"
+                    type="text"
+                    autocomplete="address-level2"
+                    placeholder="City"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-city-error"
+                  />
+                  <p class="dl-error" id="dl-city-error" hidden></p>
+                </div>
+
+                <div class="dl-field">
+                  <label for="dl-state">
+                    State <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-state"
+                    name="state"
+                    type="text"
+                    autocomplete="address-level1"
+                    placeholder="State"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-state-error"
+                  />
+                  <p class="dl-error" id="dl-state-error" hidden></p>
+                </div>
+
+                <div class="dl-field">
+                  <label for="dl-pincode">
+                    PIN code <span class="dl-req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="dl-pincode"
+                    name="pincode"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                    maxlength="6"
+                    pattern="[0-9]{6}"
+                    spellcheck="false"
+                    placeholder="6-digit PIN"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-errormessage="dl-pincode-error"
+                  />
+                  <p class="dl-error" id="dl-pincode-error" hidden></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="dl-block">
+              <legend>Where you want to sell</legend>
+              <div class="dl-field">
+                <label for="dl-territory">
+                  City, district, or territory you want to serve as a dealer
+                  <span class="dl-req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="dl-territory"
+                  name="territory"
+                  type="text"
+                  placeholder="Example: Pune district"
+                  aria-required="true"
+                  aria-invalid="false"
+                  aria-errormessage="dl-territory-error"
+                />
+                <p class="dl-error" id="dl-territory-error" hidden></p>
+              </div>
+            </fieldset>
+
+            <fieldset
+              class="dl-block"
+              id="dl-products-group"
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="dl-products-hint"
+              aria-errormessage="dl-products-error"
+            >
+              <legend>
+                Products you want to deal in <span class="dl-req" aria-hidden="true">*</span>
+              </legend>
+              <p class="dl-hint" id="dl-products-hint">Select every category that applies. At least one is required.</p>
+              <div class="dl-choices">
+                <label class="dl-check">
+                  <input type="checkbox" name="products" value="Water Products" />
+                  <span>Water Products</span>
+                </label>
+                <label class="dl-check">
+                  <input type="checkbox" name="products" value="Water ATM" />
+                  <span>Water ATM</span>
+                </label>
+                <label class="dl-check">
+                  <input type="checkbox" name="products" value="IoT Products" />
+                  <span>IoT Products</span>
+                </label>
+                <label class="dl-check">
+                  <input type="checkbox" name="products" value="Water Infrastructure" />
+                  <span>Water Infrastructure</span>
+                </label>
+                <label class="dl-check">
+                  <input type="checkbox" name="products" value="Solar Products" />
+                  <span>Solar Products</span>
+                </label>
+                <label class="dl-check">
+                  <input type="checkbox" name="products" value="Digital Products" />
+                  <span>Digital Products</span>
+                </label>
+              </div>
+              <p class="dl-error" id="dl-products-error" hidden></p>
+            </fieldset>
+
+            <fieldset
+              class="dl-block"
+              id="dl-business-type-group"
+              aria-required="true"
+              aria-invalid="false"
+              aria-errormessage="dl-business-type-error"
+            >
+              <legend>
+                Type of business you currently operate <span class="dl-req" aria-hidden="true">*</span>
+              </legend>
+              <div class="dl-choices">
+                <label class="dl-check">
+                  <input type="radio" name="business_type" value="Retail shop" />
+                  <span>Retail shop</span>
+                </label>
+                <label class="dl-check">
+                  <input type="radio" name="business_type" value="Distributor" />
+                  <span>Distributor</span>
+                </label>
+                <label class="dl-check">
+                  <input type="radio" name="business_type" value="Water treatment business" />
+                  <span>Water treatment business</span>
+                </label>
+                <label class="dl-check">
+                  <input type="radio" name="business_type" value="Installation or service business" />
+                  <span>Installation or service business</span>
+                </label>
+                <label class="dl-check">
+                  <input type="radio" name="business_type" value="Other" />
+                  <span>Other</span>
+                </label>
+              </div>
+              <p class="dl-error" id="dl-business-type-error" hidden></p>
+            </fieldset>
+
+            <fieldset class="dl-block">
+              <legend>Your current business <span class="dl-optional">(optional)</span></legend>
+              <div class="dl-grid">
+                <div class="dl-field">
+                  <label for="dl-years">
+                    Years in business <span class="dl-optional">(optional)</span>
+                  </label>
+                  <input
+                    id="dl-years"
+                    name="years"
+                    type="number"
+                    inputmode="numeric"
+                    min="0"
+                    max="100"
+                    step="1"
+                    placeholder="0–100"
+                    aria-invalid="false"
+                    aria-errormessage="dl-years-error"
+                  />
+                  <p class="dl-error" id="dl-years-error" hidden></p>
+                </div>
+
+                <div class="dl-field">
+                  <label for="dl-brands">
+                    Products or brands currently sold <span class="dl-optional">(optional)</span>
+                  </label>
+                  <input
+                    id="dl-brands"
+                    name="brands"
+                    type="text"
+                    placeholder="Brands or products you sell today"
+                    aria-invalid="false"
+                  />
+                </div>
+              </div>
+
+              <div class="dl-question">
+                <p class="dl-q" id="dl-customers-label">
+                  Main customers <span class="dl-optional">(optional)</span>
+                </p>
+                <div class="dl-choices" role="group" aria-labelledby="dl-customers-label">
+                  <label class="dl-check">
+                    <input type="checkbox" name="customers" value="Households" />
+                    <span>Households</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="customers" value="Businesses" />
+                    <span>Businesses</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="customers" value="Institutions" />
+                    <span>Institutions</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="customers" value="Industries" />
+                    <span>Industries</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="customers" value="Government" />
+                    <span>Government</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="customers" value="Other" />
+                    <span>Other</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="dl-question">
+                <p class="dl-q" id="dl-facilities-label">
+                  Do you have a showroom, warehouse, sales team, or installation and service team?
+                  <span class="dl-optional">(optional)</span>
+                </p>
+                <div class="dl-choices" role="group" aria-labelledby="dl-facilities-label">
+                  <label class="dl-check">
+                    <input type="checkbox" name="facilities" value="Showroom" />
+                    <span>Showroom</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="facilities" value="Warehouse" />
+                    <span>Warehouse</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="facilities" value="Sales team" />
+                    <span>Sales team</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="checkbox" name="facilities" value="Installation and service team" />
+                    <span>Installation and service team</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="dl-question">
+                <p class="dl-q" id="dl-previous-label">
+                  Have you previously sold or serviced water purification or related products?
+                  <span class="dl-optional">(optional)</span>
+                </p>
+                <div class="dl-choices dl-choices-inline" role="radiogroup" aria-labelledby="dl-previous-label">
+                  <label class="dl-check">
+                    <input type="radio" name="previous_water" value="Yes" />
+                    <span>Yes</span>
+                  </label>
+                  <label class="dl-check">
+                    <input type="radio" name="previous_water" value="No" />
+                    <span>No</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="dl-field dl-question">
+                <label for="dl-start">
+                  When would you like to start the dealership? <span class="dl-optional">(optional)</span>
+                </label>
+                <input
+                  id="dl-start"
+                  name="start"
+                  type="text"
+                  placeholder="Example: next month, or after the monsoon"
+                />
+              </div>
+            </fieldset>
+
+            <fieldset class="dl-block">
+              <legend>Why Nand Tech</legend>
+              <div class="dl-field">
+                <label for="dl-why">
+                  Briefly, why do you want to become a Nand Tech dealer?
+                  <span class="dl-req" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="dl-why"
+                  name="why"
+                  rows="4"
+                  placeholder="A sentence or two is enough."
+                  aria-required="true"
+                  aria-invalid="false"
+                  aria-errormessage="dl-why-error"
+                ></textarea>
+                <p class="dl-error" id="dl-why-error" hidden></p>
+              </div>
+            </fieldset>
+
+            <fieldset class="dl-block dl-consent-block" aria-required="true">
+              <legend>Consent <span class="dl-req" aria-hidden="true">*</span></legend>
+              <label class="dl-check dl-consent">
+                <input
+                  id="dl-consent"
+                  type="checkbox"
+                  name="consent"
+                  value="yes"
+                  aria-required="true"
+                  aria-invalid="false"
+                  aria-errormessage="dl-consent-error"
+                />
+                <span>I agree to be contacted by Nand Advanced Technologies about my dealer registration.</span>
+              </label>
+              <p class="dl-error" id="dl-consent-error" hidden></p>
+            </fieldset>
+
+            <div class="dl-actions">
+              <button class="btn btn-green" type="submit">Submit dealer enquiry</button>
+              <p class="dl-disclaimer">Submitting opens WhatsApp so you can send this dealer enquiry to our team.</p>
+            </div>
+          </form>
+
+          <aside class="dl-sidebar" aria-label="About this enquiry">
+            <div class="dl-note">
+              <p class="dl-kicker">Good to know</p>
+              <h2>A short first enquiry</h2>
+              <p>
+                Nand Tech can ask for GST details and business documents after the
+                first conversation, so this form stays easy to complete.
+              </p>
+              <ul class="dl-contact">
+                <li>
+                  <span>Phone</span>
+                  <a href="tel:+917303095509">+91 7303095509</a>
+                </li>
+                <li>
+                  <span>Email</span>
+                  <a href="mailto:info@nandtechgroup.com">info@nandtechgroup.com</a>
+                </li>
+              </ul>
+            </div>
+          </aside>
         </div>
       </section>
     </main>
 
     <div id="site-footer"></div>
     <script type="module" src="/src/page.js"></script>
+    <script type="module">
+      const form = document.querySelector('.dl-form')
+      const WHATSAPP_NUMBER = '917303095509'
+      const alertEl = document.getElementById('dl-form-alert')
+
+      const textOf = (data, name) => String(data.get(name) ?? '').trim()
+
+      const listOf = (data, name) =>
+        data
+          .getAll(name)
+          .map((value) => String(value).trim())
+          .filter(Boolean)
+
+      const setError = (control, errorId, message) => {
+        const errorEl = document.getElementById(errorId)
+        if (errorEl) {
+          errorEl.textContent = message
+          errorEl.hidden = !message
+        }
+        if (control) control.setAttribute('aria-invalid', message ? 'true' : 'false')
+      }
+
+      const focusTarget = (control) => {
+        if (!control) return null
+        if (control.matches?.('input, textarea, select, button')) return control
+        return control.querySelector?.('input, textarea, select') || control
+      }
+
+      const checkedValue = (name) =>
+        form.querySelector(`input[name="${name}"]:checked`)?.value?.trim() || ''
+
+      const addLine = (lines, label, value) => {
+        const text = String(value ?? '').trim()
+        if (text) lines.push(`${label}: ${text}`)
+      }
+
+      form?.addEventListener('submit', (event) => {
+        event.preventDefault()
+
+        const data = new FormData(form)
+        const fullName = textOf(data, 'full_name')
+        const businessName = textOf(data, 'business_name')
+        const mobile = textOf(data, 'mobile')
+        const mobileDigits = mobile.replace(/\D/g, '')
+        const email = textOf(data, 'email')
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+        const address = textOf(data, 'address')
+        const city = textOf(data, 'city')
+        const state = textOf(data, 'state')
+        const pincode = textOf(data, 'pincode')
+        const territory = textOf(data, 'territory')
+        const products = listOf(data, 'products')
+        const businessType = checkedValue('business_type')
+        const years = textOf(data, 'years')
+        const yearsOk = years === '' || (/^\d{1,3}$/.test(years) && Number(years) <= 100)
+        const brands = textOf(data, 'brands')
+        const customers = listOf(data, 'customers')
+        const facilities = listOf(data, 'facilities')
+        const previousWater = checkedValue('previous_water')
+        const start = textOf(data, 'start')
+        const why = textOf(data, 'why')
+        const consent = Boolean(form.querySelector('input[name="consent"]')?.checked)
+
+        const productsGroup = document.getElementById('dl-products-group')
+        const businessTypeGroup = document.getElementById('dl-business-type-group')
+
+        /** @type {HTMLElement | null} */
+        let firstInvalid = null
+        const flag = (control, errorId, message) => {
+          setError(control, errorId, message)
+          if (message && !firstInvalid) firstInvalid = focusTarget(control)
+        }
+
+        flag(form.elements.namedItem('full_name'), 'dl-full-name-error', fullName ? '' : 'Enter your full name.')
+        flag(
+          form.elements.namedItem('business_name'),
+          'dl-business-name-error',
+          businessName ? '' : 'Enter your business name.',
+        )
+        flag(
+          form.elements.namedItem('mobile'),
+          'dl-mobile-error',
+          !mobile
+            ? 'Enter a mobile or WhatsApp number.'
+            : mobileDigits.length >= 10 && mobileDigits.length <= 15
+              ? ''
+              : 'Enter a valid mobile or WhatsApp number with at least 10 digits.',
+        )
+        flag(
+          form.elements.namedItem('email'),
+          'dl-email-error',
+          !email ? 'Enter your business email address.' : emailOk ? '' : 'Enter a valid email address, such as name@company.com.',
+        )
+        flag(form.elements.namedItem('address'), 'dl-address-error', address ? '' : 'Enter the full business address.')
+        flag(form.elements.namedItem('city'), 'dl-city-error', city ? '' : 'Enter the city.')
+        flag(form.elements.namedItem('state'), 'dl-state-error', state ? '' : 'Enter the state.')
+        flag(
+          form.elements.namedItem('pincode'),
+          'dl-pincode-error',
+          /^\d{6}$/.test(pincode) ? '' : 'Enter a 6-digit PIN code.',
+        )
+        flag(
+          form.elements.namedItem('territory'),
+          'dl-territory-error',
+          territory ? '' : 'Enter the city, district, or territory you want to serve.',
+        )
+        flag(productsGroup, 'dl-products-error', products.length ? '' : 'Select at least one product category.')
+        flag(
+          businessTypeGroup,
+          'dl-business-type-error',
+          businessType ? '' : 'Select the type of business you currently operate.',
+        )
+        flag(
+          form.elements.namedItem('years'),
+          'dl-years-error',
+          yearsOk ? '' : 'Enter a whole number from 0 to 100, or leave this blank.',
+        )
+        flag(
+          form.elements.namedItem('why'),
+          'dl-why-error',
+          why ? '' : 'Tell us briefly why you want to become a Nand Tech dealer.',
+        )
+        flag(
+          form.elements.namedItem('consent'),
+          'dl-consent-error',
+          consent ? '' : 'Please agree to be contacted about your dealer registration.',
+        )
+
+        if (firstInvalid) {
+          if (alertEl) {
+            alertEl.textContent = 'Please complete the required fields highlighted below. Nothing has been sent.'
+            alertEl.hidden = false
+          }
+          firstInvalid.focus()
+          return
+        }
+
+        if (alertEl) {
+          alertEl.textContent = ''
+          alertEl.hidden = true
+        }
+
+        const lines = ['Hello Nand Tech, I would like to apply for a dealership.', '']
+        addLine(lines, 'Full name', fullName)
+        addLine(lines, 'Business name', businessName)
+        addLine(lines, 'Mobile or WhatsApp', mobile)
+        addLine(lines, 'Business email', email)
+        lines.push('', 'Business location')
+        addLine(lines, 'Address', address)
+        addLine(lines, 'City', city)
+        addLine(lines, 'State', state)
+        addLine(lines, 'PIN code', pincode)
+        lines.push('')
+        addLine(lines, 'City, district, or territory', territory)
+        addLine(lines, 'Products', products.join(', '))
+        addLine(lines, 'Type of business', businessType)
+        addLine(lines, 'Years in business', years)
+        addLine(lines, 'Products or brands currently sold', brands)
+        addLine(lines, 'Main customers', customers.join(', '))
+        addLine(lines, 'Showroom, warehouse, sales team, or installation and service team', facilities.join(', '))
+        addLine(lines, 'Previously sold or serviced water purification or related products', previousWater)
+        addLine(lines, 'When you would like to start', start)
+        lines.push('', 'Why you want to become a Nand Tech dealer:', why)
+        lines.push(
+          '',
+          'Consent: I agree to be contacted by Nand Advanced Technologies about my dealer registration.',
+        )
+
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`
+        window.location.assign(url)
+      })
+    </script>
   </body>
 </html>

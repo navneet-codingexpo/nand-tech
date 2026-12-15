@@ -122,6 +122,338 @@
         </div>
       </section>
 
+      <section class="cp-section cp-enquiry-section" id="channel-partner-enquiry">
+        <div class="container">
+          <div class="cp-sec-head">
+            <p class="cp-tag">Channel Partner Enquiry</p>
+            <h2 id="cp-enquiry-title">Channel partner enquiry</h2>
+            <p>
+              Share your business details and the Nand Tech products you want to
+              offer. Our channel team will use this to understand your proposal.
+            </p>
+          </div>
+
+          <form class="cp-enquiry" id="cp-enquiry-form" action="#" method="post" aria-labelledby="cp-enquiry-title">
+            <fieldset class="cp-enquiry-block">
+              <legend>Contact details</legend>
+              <div class="cp-enquiry-grid">
+                <label>
+                  Full name <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                  <input type="text" name="full_name" required aria-required="true" autocomplete="name" placeholder="Your full name" />
+                </label>
+                <label>
+                  Business or company name <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                  <input type="text" name="company" required aria-required="true" autocomplete="organization" placeholder="Registered or trade name" />
+                </label>
+                <label>
+                  Mobile number <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                  <input type="tel" name="mobile" required aria-required="true" autocomplete="tel" placeholder="+91 XXXXXXXXXX" />
+                </label>
+                <label>
+                  Email address <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                  <input type="email" name="email" required aria-required="true" autocomplete="email" placeholder="you@example.com" />
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block">
+              <legend>Business location</legend>
+              <div class="cp-enquiry-grid">
+                <label>
+                  City <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                  <input type="text" name="city" required aria-required="true" autocomplete="address-level2" placeholder="City" />
+                </label>
+                <label>
+                  State <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                  <input type="text" name="state" required aria-required="true" autocomplete="address-level1" placeholder="State" />
+                </label>
+                <label>
+                  PIN code <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                  <input
+                    type="text"
+                    name="pin"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                    required
+                    aria-required="true"
+                    minlength="6"
+                    maxlength="6"
+                    pattern="[0-9]{6}"
+                    title="Enter a 6-digit PIN code"
+                    placeholder="6-digit PIN"
+                  />
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block" aria-required="true">
+              <legend>Partnership model <span class="cp-enquiry-req" aria-hidden="true">*</span></legend>
+              <div class="cp-enquiry-options">
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="partnership_model" value="Authorized Distributor" required aria-required="true" />
+                  <span>Authorized Distributor</span>
+                </label>
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="partnership_model" value="Retail Dealer Partner" required aria-required="true" />
+                  <span>Retail Dealer Partner</span>
+                </label>
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="partnership_model" value="OEM / B2B Supply Partner" required aria-required="true" />
+                  <span>OEM / B2B Supply Partner</span>
+                </label>
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="partnership_model" value="Authorized Service Provider" required aria-required="true" />
+                  <span>Authorized Service Provider</span>
+                </label>
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="partnership_model" value="Corporate Project Partner" required aria-required="true" />
+                  <span>Corporate Project Partner</span>
+                </label>
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="partnership_model" value="Referral &amp; Sales Associate" required aria-required="true" />
+                  <span>Referral &amp; Sales Associate</span>
+                </label>
+              </div>
+              <label class="cp-enquiry-follow">
+                City, district, or region to cover <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                <input type="text" name="coverage" required aria-required="true" placeholder="City, district, or region" />
+              </label>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block" id="cp-products" aria-required="true" aria-describedby="cp-products-hint" tabindex="-1">
+              <legend>Nand Tech products or solutions of interest <span class="cp-enquiry-req" aria-hidden="true">*</span></legend>
+              <p class="cp-enquiry-hint" id="cp-products-hint">Select at least one. You can choose more than one.</p>
+              <p class="cp-enquiry-error" id="cp-products-error" role="alert" hidden>Select at least one product or solution.</p>
+
+              <fieldset class="cp-enquiry-cat">
+                <legend>Water Products</legend>
+                <div class="cp-enquiry-options">
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Water Products" />
+                    <span>Water Products</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Domestic Drinking Water Solution" />
+                    <span>Domestic Drinking Water Solution</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Domestic Alkaline Water Ionizers" />
+                    <span>Domestic Alkaline Water Ionizers</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Domestic Hydrogen Water" />
+                    <span>Domestic Hydrogen Water</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Commercial Drinking Water" />
+                    <span>Commercial Drinking Water</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Industrial Drinking Water" />
+                    <span>Industrial Drinking Water</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <label class="cp-enquiry-option cp-enquiry-line">
+                <input type="checkbox" name="products" value="Water ATM" />
+                <span>Water ATM</span>
+              </label>
+
+              <fieldset class="cp-enquiry-cat">
+                <legend>Solar Products</legend>
+                <div class="cp-enquiry-options">
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Solar Products" />
+                    <span>Solar Products</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Solar Water Pumps" />
+                    <span>Solar Water Pumps</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Rooftop Solar Systems" />
+                    <span>Rooftop Solar Systems</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Solar EV Charging" />
+                    <span>Solar EV Charging</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Solar Street &amp; Outdoor Lighting" />
+                    <span>Solar Street &amp; Outdoor Lighting</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Solar Power &amp; Energy Storage" />
+                    <span>Solar Power &amp; Energy Storage</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Solar Agriculture Solutions" />
+                    <span>Solar Agriculture Solutions</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Solar Infrastructure" />
+                    <span>Solar Infrastructure</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="cp-enquiry-cat">
+                <legend>Water Service Products</legend>
+                <div class="cp-enquiry-options">
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Water Service Products" />
+                    <span>Water Service Products</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Water Chiller Systems" />
+                    <span>Water Chiller Systems</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Insulated Water Jugs" />
+                    <span>Insulated Water Jugs</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="products" value="Water Containers &amp; Cans" />
+                    <span>Water Containers &amp; Cans</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <label class="cp-enquiry-option cp-enquiry-line">
+                <input type="checkbox" name="products" value="IoT Products" />
+                <span>IoT Products</span>
+              </label>
+              <label class="cp-enquiry-option cp-enquiry-line">
+                <input type="checkbox" name="products" value="Water Infrastructure" />
+                <span>Water Infrastructure</span>
+              </label>
+              <label class="cp-enquiry-option cp-enquiry-line">
+                <input type="checkbox" name="products" value="Digital Products" />
+                <span>Digital Products</span>
+              </label>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block">
+              <legend>About the business</legend>
+              <label>
+                What the business currently sells or provides <span class="cp-enquiry-req" aria-hidden="true">*</span>
+                <textarea name="current_business" rows="4" required aria-required="true" placeholder="Products, services, or projects you offer today"></textarea>
+              </label>
+              <div class="cp-enquiry-grid">
+                <label>
+                  Years the business has been operating <span class="cp-enquiry-optional">(Optional)</span>
+                  <input type="number" name="years" min="0" max="100" step="1" inputmode="numeric" placeholder="0–100" />
+                </label>
+              </div>
+              <fieldset class="cp-enquiry-sub">
+                <legend>Customers mainly served <span class="cp-enquiry-optional">(Optional)</span></legend>
+                <div class="cp-enquiry-options">
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="customers" value="Homes" />
+                    <span>Homes</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="customers" value="Offices" />
+                    <span>Offices</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="customers" value="Institutions" />
+                    <span>Institutions</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="customers" value="Industries" />
+                    <span>Industries</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="customers" value="Government" />
+                    <span>Government</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="customers" value="Other" />
+                    <span>Other</span>
+                  </label>
+                </div>
+              </fieldset>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block cp-enquiry-cap" id="cp-capability" hidden>
+              <legend>Existing capability <span class="cp-enquiry-optional">(Optional)</span></legend>
+              <p class="cp-enquiry-hint" id="cp-capability-hint"></p>
+              <div class="cp-enquiry-options" id="cp-capability-options" aria-live="polite"></div>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block">
+              <legend>Previously worked with water purification, water ATMs, solar, IoT, or infrastructure products? <span class="cp-enquiry-optional">(Optional)</span></legend>
+              <div class="cp-enquiry-options cp-enquiry-options-inline">
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="prior_experience" value="Yes" />
+                  <span>Yes</span>
+                </label>
+                <label class="cp-enquiry-option">
+                  <input type="radio" name="prior_experience" value="No" />
+                  <span>No</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block">
+              <legend>Opportunity and support</legend>
+              <label>
+                Expected sales or project opportunities in the proposed region <span class="cp-enquiry-optional">(Optional)</span>
+                <textarea name="opportunities" rows="4" placeholder="The kind of sales or projects you expect in this region"></textarea>
+              </label>
+              <fieldset class="cp-enquiry-sub">
+                <legend>Support needed from Nand Tech <span class="cp-enquiry-optional">(Optional)</span></legend>
+                <div class="cp-enquiry-options">
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="support" value="Product training" />
+                    <span>Product training</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="support" value="Technical support" />
+                    <span>Technical support</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="support" value="Marketing materials" />
+                    <span>Marketing materials</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="support" value="Leads" />
+                    <span>Leads</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="support" value="Pricing information" />
+                    <span>Pricing information</span>
+                  </label>
+                  <label class="cp-enquiry-option">
+                    <input type="checkbox" name="support" value="Other" />
+                    <span>Other</span>
+                  </label>
+                </div>
+              </fieldset>
+              <label class="cp-enquiry-follow">
+                Anything else about the partnership proposal <span class="cp-enquiry-optional">(Optional)</span>
+                <textarea name="additional" rows="4" placeholder="Anything else you want the channel team to know"></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset class="cp-enquiry-block">
+              <legend>Consent</legend>
+              <label class="cp-enquiry-option cp-enquiry-consent">
+                <input type="checkbox" name="consent" value="yes" required aria-required="true" />
+                <span>I agree to be contacted by Nand Advanced Technologies about my channel partner inquiry. <span class="cp-enquiry-req" aria-hidden="true">*</span></span>
+              </label>
+            </fieldset>
+
+            <div class="cp-enquiry-actions">
+              <button class="btn btn-green" type="submit">Submit channel partner enquiry</button>
+              <p class="cp-enquiry-note">Submitting opens WhatsApp so you can send this enquiry to our team at +91 7303095509.</p>
+            </div>
+          </form>
+        </div>
+      </section>
+
       <section class="cp-section">
         <div class="container">
           <div class="cp-sec-head">
@@ -328,5 +660,139 @@
 
     <div id="site-footer"></div>
     <script type="module" src="/src/page.js"></script>
+    <script type="module">
+      const form = document.querySelector('.cp-enquiry')
+      const WHATSAPP_NUMBER = '917303095509'
+      const CAPABILITY_OPTIONS = {
+        'Authorized Distributor': ['Sales team', 'Dealer network', 'Warehouse'],
+        'Retail Dealer Partner': ['Showroom', 'Sales team'],
+        'OEM / B2B Supply Partner': ['Sales team', 'Warehouse', 'Technical team'],
+        'Authorized Service Provider': ['Service team', 'Spare-parts stock'],
+        'Corporate Project Partner': ['Project team', 'Sales team'],
+        'Referral & Sales Associate': ['Sales team'],
+      }
+
+      const capField = document.getElementById('cp-capability')
+      const capOptions = document.getElementById('cp-capability-options')
+      const capHint = document.getElementById('cp-capability-hint')
+      const productGroup = document.getElementById('cp-products')
+      const productError = document.getElementById('cp-products-error')
+
+      const selectedValues = (name) =>
+        [...form.querySelectorAll(`input[name="${name}"]:checked`)]
+          .map((input) => input.value.trim())
+          .filter(Boolean)
+
+      const addLine = (lines, label, value) => {
+        const text = String(value ?? '').trim()
+        if (text) lines.push(`${label}: ${text}`)
+      }
+
+      const renderCapabilities = (model) => {
+        const options = CAPABILITY_OPTIONS[model] || []
+        capOptions.replaceChildren()
+        if (!options.length) {
+          capField.hidden = true
+          capHint.textContent = ''
+          return
+        }
+
+        options.forEach((option) => {
+          const label = document.createElement('label')
+          label.className = 'cp-enquiry-option'
+          const input = document.createElement('input')
+          input.type = 'checkbox'
+          input.name = 'capabilities'
+          input.value = option
+          const text = document.createElement('span')
+          text.textContent = option
+          label.append(input, text)
+          capOptions.append(label)
+        })
+
+        capHint.textContent = `Optional capabilities for the ${model} model. Select any that apply.`
+        capField.hidden = false
+      }
+
+      const selectedModel = form?.querySelector('input[name="partnership_model"]:checked')
+      if (selectedModel) renderCapabilities(selectedModel.value)
+
+      form?.addEventListener('change', (event) => {
+        const target = event.target
+        if (!(target instanceof HTMLInputElement)) return
+        if (target.name === 'partnership_model' && target.checked) {
+          renderCapabilities(target.value)
+        }
+        if (target.name === 'products' && target.checked) {
+          productError.hidden = true
+          productGroup.removeAttribute('aria-invalid')
+        }
+      })
+
+      form?.addEventListener('submit', (event) => {
+        event.preventDefault()
+        if (!form.reportValidity()) return
+
+        const products = selectedValues('products')
+        const consent = form.querySelector('input[name="consent"]')
+
+        if (!products.length) {
+          productError.hidden = false
+          productGroup.setAttribute('aria-invalid', 'true')
+          productGroup.focus()
+          return
+        }
+
+        productError.hidden = true
+        productGroup.removeAttribute('aria-invalid')
+
+        if (!consent?.checked) {
+          consent?.focus()
+          consent?.reportValidity()
+          return
+        }
+
+        const data = new FormData(form)
+        const lines = ['Hello NATPL, I would like to enquire about a channel partnership.', '']
+
+        addLine(lines, 'Full name', data.get('full_name'))
+        addLine(lines, 'Business or company name', data.get('company'))
+        addLine(lines, 'Mobile number', data.get('mobile'))
+        addLine(lines, 'Email address', data.get('email'))
+        addLine(lines, 'City', data.get('city'))
+        addLine(lines, 'State', data.get('state'))
+        addLine(lines, 'PIN code', data.get('pin'))
+        addLine(lines, 'Partnership model', data.get('partnership_model'))
+        addLine(lines, 'City, district, or region to cover', data.get('coverage'))
+        lines.push(`Products or solutions of interest: ${products.join(', ')}`)
+        addLine(lines, 'What the business currently sells or provides', data.get('current_business'))
+        addLine(lines, 'Years the business has been operating', data.get('years'))
+
+        const customers = selectedValues('customers')
+        if (customers.length) lines.push(`Customers mainly served: ${customers.join(', ')}`)
+
+        const capabilities = selectedValues('capabilities')
+        if (capabilities.length) lines.push(`Existing capability: ${capabilities.join(', ')}`)
+
+        addLine(
+          lines,
+          'Previously worked with water purification, water ATMs, solar, IoT, or infrastructure products',
+          data.get('prior_experience'),
+        )
+        addLine(lines, 'Expected sales or project opportunities in the proposed region', data.get('opportunities'))
+
+        const support = selectedValues('support')
+        if (support.length) lines.push(`Support needed from Nand Tech: ${support.join(', ')}`)
+
+        addLine(lines, 'Anything else about the partnership proposal', data.get('additional'))
+        lines.push(
+          '',
+          'Consent: I agree to be contacted by Nand Advanced Technologies about my channel partner inquiry.',
+        )
+
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`
+        window.location.assign(url)
+      })
+    </script>
   </body>
 </html>

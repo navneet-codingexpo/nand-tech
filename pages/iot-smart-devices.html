@@ -6,7 +6,10 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Connected devices that capture water quality, flow, and asset health in real time." />
+    <meta
+      name="description"
+      content="IoT devices for Nand Advanced Technologies water purification systems. Monitor RO plants, JALMITRA Water ATMs, and commercial units from many locations on one dashboard."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,33 +22,409 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <div id="site-header"></div>
 
-    <main id="main">
-      <section class="page-hero">
-        <div class="container">
-          <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/">Home</a>
-            <span>/</span>
-            <span>Technology</span>
-            <span>/</span>
-            <span>IoT &amp; Smart Devices</span>
-          </nav>
-          <p class="pill-label">Technology</p>
-          <h1>IoT &amp; Smart Devices</h1>
-          <p class="lead">Connected devices that capture water quality, flow, and asset health in real time.</p>
+    <main id="main" class="iot-page">
+      <section class="iot-hero" aria-labelledby="iot-hero-title">
+        <div class="container iot-hero-grid">
+          <div class="iot-hero-copy">
+            <nav class="iot-crumb" aria-label="Breadcrumb">
+              <a href="/">Home</a>
+              <span aria-hidden="true">/</span>
+              <span>Technology</span>
+              <span aria-hidden="true">/</span>
+              <span>IoT &amp; Smart Devices</span>
+            </nav>
+            <p class="iot-badge">Technology · IoT</p>
+            <h1 id="iot-hero-title">
+              Monitor water purification
+              <span>from many locations</span>
+            </h1>
+            <p class="iot-lead">
+              Nand Advanced Technologies fits IoT devices to water purification
+              systems so operators can watch RO plants, JALMITRA Water ATMs, and
+              commercial units that are not in the same place — from one dashboard.
+            </p>
+            <div class="iot-actions">
+              <a class="btn btn-green" href="/contact">
+                Talk about monitoring
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="btn btn-ghost-light" href="/products/water-products">Water products</a>
+            </div>
+            <ul class="iot-chips" aria-label="What can be watched">
+              <li>Water quality</li>
+              <li>Flow</li>
+              <li>Tank level</li>
+              <li>Faults</li>
+            </ul>
+          </div>
+          <figure class="iot-hero-frame">
+            <img
+              src="/images/iot-water-monitor.jpg"
+              alt="A laptop and a phone showing water quality, flow, tank level, and power, placed in front of a purification plant with blue filter housings"
+            />
+            <figcaption>
+              <span><i class="iot-dot" aria-hidden="true"></i> Plant room</span>
+              <span><i class="iot-dot" aria-hidden="true"></i> Readings on a screen</span>
+              <span><i class="iot-dot" aria-hidden="true"></i> Checked away from the site</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="page-content">
+      <section class="iot-section" id="iot-layer" aria-labelledby="iot-layer-title">
         <div class="container">
-          <div class="page-panel">
-            <p>
-              This page is a scaffold for <strong>IoT &amp; Smart Devices</strong>. Detailed
-              product specifications, galleries, and case studies can be added here
-              next while the shared navigation and footer stay consistent across the site.
-            </p>
-            
-          <a class="btn btn-navy" href="/contact">Contact Us →</a>
+          <div class="iot-split">
+            <div class="iot-prose">
+              <p class="iot-tag">What the IoT layer does</p>
+              <h2 id="iot-layer-title">A connected layer on the purification system</h2>
+              <p>
+                The IoT layer is the part of the water system that reports back.
+                A device on the plant reads how that unit is behaving and sends
+                the picture to people who are somewhere else — another room,
+                another site, or another city.
+              </p>
+              <p>
+                It is built for the water systems Nand Advanced Technologies
+                already supplies: reverse osmosis plants, JALMITRA Water ATMs,
+                and commercial and industrial purification units. Treatment still
+                happens at the machine. The device is how that machine stays
+                visible after it is installed.
+              </p>
+              <p>
+                Alerts are part of the same layer. When something needs service,
+                the people responsible hear about it from the dashboard instead
+                of finding out on the next routine visit.
+              </p>
+            </div>
+            <figure class="iot-photo">
+              <img
+                src="/images/iot-water-sensors.jpg"
+                alt="A flow sensor, pipe fittings, and a small telemetry box with a green status light on a membrane filtration system"
+              />
+              <figcaption>Sensors and a telemetry box on the pipework of a purification system</figcaption>
+            </figure>
           </div>
+
+          <div class="iot-roles-wrap">
+            <h3 class="iot-roles-title">Who uses the view</h3>
+            <ul class="iot-roles">
+              <li>
+                <h3>Plant operators</h3>
+                <p>Check running condition across the units they look after, without travelling for every routine look.</p>
+              </li>
+              <li>
+                <h3>Institutions</h3>
+                <p>Schools, campuses, and other sites that depend on a treated-water point and need to know it is supplying.</p>
+              </li>
+              <li>
+                <h3>Dealers</h3>
+                <p>Service networks that watch the plants and Water ATMs they have supplied, and plan visits from a fault rather than a guess.</p>
+              </li>
+              <li>
+                <h3>Facility teams</h3>
+                <p>Building and campus staff who need a clear reason to attend to a tank, a filter, a membrane, or the power supply.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="iot-section iot-section-navy" id="iot-sites" aria-labelledby="iot-sites-title">
+        <div class="container">
+          <div class="iot-prose iot-prose-light">
+            <p class="iot-tag">Monitoring from many locations</p>
+            <h2 id="iot-sites-title">One dashboard for sites that are not in the same place</h2>
+            <p>
+              Walking up to one plant is simple. Looking after plants, Water ATMs,
+              and purification units spread across towns is not. Nobody can stand
+              beside every machine.
+            </p>
+            <p>
+              Remote monitoring puts those sites on one dashboard. A purification
+              plant in one place and a Water ATM in another show up together. The
+              person responsible can see which unit is running, which one has
+              raised a fault, and which one has gone quiet — before anyone travels.
+            </p>
+          </div>
+          <div class="iot-monitor">
+            <figure class="iot-monitor-photo">
+              <img
+                src="/images/iot-multisite-dashboard.jpg"
+                alt="An operations desk with a monitor showing a map of sites labelled Plant, Water ATM, School, and Commercial, beside a room of stainless water tanks"
+              />
+            </figure>
+            <aside class="iot-console" aria-label="What the shared dashboard is for">
+              <p class="iot-console-kicker">One dashboard</p>
+              <ul>
+                <li>
+                  <span class="iot-dot" aria-hidden="true"></span>
+                  <div>
+                    <strong>Many sites</strong>
+                    <span>Plants, ATMs, and purification units listed together.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="iot-dot" aria-hidden="true"></span>
+                  <div>
+                    <strong>Different cities</strong>
+                    <span>A site here and a site elsewhere, on the same view.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="iot-dot" aria-hidden="true"></span>
+                  <div>
+                    <strong>What changed</strong>
+                    <span>Quality, flow, level, power, and faults — not only whether the power lamp is on.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="iot-dot" aria-hidden="true"></span>
+                  <div>
+                    <strong>Who acts</strong>
+                    <span>An alert reaches the operators, dealers, or facility team for that unit.</span>
+                  </div>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="iot-section iot-section-soft" id="iot-measure" aria-labelledby="iot-measure-title">
+        <div class="container">
+          <div class="iot-prose">
+            <p class="iot-tag">What the devices measure</p>
+            <h2 id="iot-measure-title">The readings a visit would check, without the visit</h2>
+            <p>
+              Each device watches the things that show whether a purification unit
+              is actually doing its job. These are the same checks a technician
+              makes on site, available from the dashboard.
+            </p>
+          </div>
+          <ul class="iot-metrics">
+            <li>
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3s6 6.2 6 10a6 6 0 1 1-12 0c0-3.8 6-10 6-10z"></path>
+                </svg>
+              </span>
+              <h3>Water quality</h3>
+              <p>Whether treated water is staying in the range the plant is set to produce.</p>
+            </li>
+            <li>
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 12c2.2-2 3.8-2 6 0s3.8 2 6 0 3.8-2 6 0"></path>
+                  <path d="M3 17c2.2-2 3.8-2 6 0s3.8 2 6 0 3.8-2 6 0"></path>
+                </svg>
+              </span>
+              <h3>Flow</h3>
+              <p>How much water is moving through the system, so a drop in output is visible.</p>
+            </li>
+            <li>
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M8 3h8l1 4H7l1-4z"></path>
+                  <path d="M7 7h10v12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V7z"></path>
+                  <path d="M9 14h6"></path>
+                </svg>
+              </span>
+              <h3>Tank level</h3>
+              <p>Whether storage is filling, holding, or running low.</p>
+            </li>
+            <li>
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16l-6.2 7.2V19l-3.6 1.6v-9.4L4 4z"></path>
+                </svg>
+              </span>
+              <h3>Filter and membrane</h3>
+              <p>When cartridges or membranes need attention, before output falls away.</p>
+            </li>
+            <li>
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"></path>
+                </svg>
+              </span>
+              <h3>Power</h3>
+              <p>Whether the unit has supply, and when it has stopped because power is out.</p>
+            </li>
+            <li>
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3l9 16H3L12 3z"></path>
+                  <path d="M12 10v4"></path>
+                  <path d="M12 17h.01"></path>
+                </svg>
+              </span>
+              <h3>Faults</h3>
+              <p>Alarms from the plant, such as a stopped pump or a condition the controller has flagged.</p>
+            </li>
+            <li>
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="8"></circle>
+                  <path d="M12 8v5l3 2"></path>
+                </svg>
+              </span>
+              <h3>Uptime</h3>
+              <p>Whether the unit has been running, and when it has been quiet for longer than it should.</p>
+            </li>
+            <li class="iot-metric-alert">
+              <span class="iot-metric-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"></path>
+                  <path d="M10 19a2 2 0 0 0 4 0"></path>
+                </svg>
+              </span>
+              <h3>Service alerts</h3>
+              <p>When quality, flow, level, power, or a fault needs a person, an alert is raised so the visit has a reason.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="iot-section" id="iot-how" aria-labelledby="iot-how-title">
+        <div class="container">
+          <div class="iot-prose">
+            <p class="iot-tag">How it works</p>
+            <h2 id="iot-how-title">From the plant to a service visit</h2>
+            <p>
+              The path is the same whether the unit is an RO plant, a Water ATM,
+              or a commercial purification system. The device stays on the
+              equipment. People watch it from wherever they work.
+            </p>
+          </div>
+          <ol class="iot-steps">
+            <li>
+              <span class="iot-step-no">01</span>
+              <div>
+                <h3>Device on the plant</h3>
+                <p>An IoT device is fitted to the RO plant, Water ATM, or purification unit and reads the signals that describe how it is running.</p>
+              </div>
+            </li>
+            <li>
+              <span class="iot-step-no">02</span>
+              <div>
+                <h3>Data link</h3>
+                <p>Readings leave the site over the data connection available there, so the plant does not have to be staffed for every check.</p>
+              </div>
+            </li>
+            <li>
+              <span class="iot-step-no">03</span>
+              <div>
+                <h3>Dashboard</h3>
+                <p>Operators open one dashboard and see the sites they look after, whether those sites are in the same town or in different cities.</p>
+              </div>
+            </li>
+            <li>
+              <span class="iot-step-no">04</span>
+              <div>
+                <h3>Alert</h3>
+                <p>When quality, flow, tank level, a filter, power, or a fault needs attention, an alert is raised for the people responsible for that unit.</p>
+              </div>
+            </li>
+            <li>
+              <span class="iot-step-no">05</span>
+              <div>
+                <h3>Service</h3>
+                <p>A technician, dealer, or facility team visits with a reason, services the unit, and the site shows as running again on the dashboard.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="iot-section iot-section-soft" id="iot-where" aria-labelledby="iot-where-title">
+        <div class="container">
+          <div class="iot-prose">
+            <p class="iot-tag">Where it is used</p>
+            <h2 id="iot-where-title">Wherever the water system is, and the watcher is not</h2>
+            <p>
+              IoT monitoring is for NATPL water equipment that someone has to
+              look after from a distance. The places below are the kinds of
+              sites the layer is meant for. They are not a list of named projects.
+            </p>
+          </div>
+          <div class="iot-places">
+            <article class="iot-place">
+              <img
+                src="/images/hero-ro.png"
+                alt="Stainless-steel reverse osmosis plant with membrane housings, pumps, gauges, and a control panel"
+              />
+              <div>
+                <h3>RO plants</h3>
+                <p>Community and industrial reverse osmosis plants, where flow, treated-water quality, and membrane condition decide whether the plant can keep supplying.</p>
+              </div>
+            </article>
+            <article class="iot-place iot-place-atm">
+              <img
+                src="/images/hero-jalmitra.jpg"
+                alt="A girl fills a bottle at a JALMITRA Water ATM while neighbours wait with water cans"
+              />
+              <div>
+                <h3>Water ATMs</h3>
+                <p>JALMITRA and other dispensing points. A dealer or operator can see whether the ATM has power and water, and whether it needs a service visit.</p>
+              </div>
+            </article>
+            <article class="iot-place">
+              <img
+                src="/images/banner-jalmitra-kendra.jpg"
+                alt="A JALMITRA water kiosk in a village lane, with people collecting drinking water"
+              />
+              <div>
+                <h3>Schools and villages</h3>
+                <p>Drinking-water points at a school or in a village, where the people responsible are often somewhere else during the day.</p>
+              </div>
+            </article>
+            <article class="iot-place">
+              <img
+                src="/images/about.jpeg"
+                alt="Reverse osmosis skid with a filter vessel, blue cartridge housings, gauges, and a PLC control panel"
+              />
+              <div>
+                <h3>Commercial and industrial units</h3>
+                <p>Offices, institutions, and process sites that run purification as part of the building or the plant, and need faults visible to the facility team.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="iot-fit">
+            <div>
+              <h3>How this fits the rest of the water range</h3>
+              <p>
+                Monitoring sits on the water product. The RO plant, the Water ATM,
+                and the commercial or industrial unit still do the purification.
+                IoT devices are how those installations stay visible once they
+                are running in different locations. The water system comes first.
+                The device and the dashboard follow it.
+              </p>
+            </div>
+            <p class="iot-fit-links">
+              <a href="/products/water-products">Water products</a>
+              <a href="/products/water-atm">Water ATM</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="iot-close" aria-labelledby="iot-close-title">
+        <div class="container iot-close-inner">
+          <div>
+            <p class="iot-tag">Next step</p>
+            <h2 id="iot-close-title">Put your water systems on one dashboard</h2>
+            <p>
+              Tell us which plants, ATMs, or purification units you want to watch.
+              We will talk through how a device fits the equipment, what operators
+              or dealers would see, and how an alert reaches the people who
+              service the site.
+            </p>
+          </div>
+          <a class="btn btn-green" href="/contact">
+            Contact us
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
       </section>
     </main>

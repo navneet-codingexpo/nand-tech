@@ -27,7 +27,12 @@
     },
     {
       "source": "/pages/current-openings.html",
-      "destination": "/careers/current-openings",
+      "destination": "/careers",
+      "permanent": true
+    },
+    {
+      "source": "/careers/current-openings",
+      "destination": "/careers",
       "permanent": true
     },
     {
@@ -206,11 +211,6 @@
       "permanent": true
     },
     {
-      "source": "/pages/ai-analytics.html",
-      "destination": "/technology/ai-analytics",
-      "permanent": true
-    },
-    {
       "source": "/pages/nems.html",
       "destination": "/technology/nems",
       "permanent": true
@@ -231,11 +231,6 @@
       "permanent": true
     },
     {
-      "source": "/pages/government-programmes.html",
-      "destination": "/partner-solutions/government-programmes",
-      "permanent": true
-    },
-    {
       "source": "/pages/channel-partner.html",
       "destination": "/partner-program/channel-partner",
       "permanent": true
@@ -253,11 +248,6 @@
     {
       "source": "/pages/video.html",
       "destination": "/resources/video",
-      "permanent": true
-    },
-    {
-      "source": "/pages/blog.html",
-      "destination": "/resources/blog",
       "permanent": true
     },
     {

@@ -8,11 +8,23 @@ function normalizePath(url = '/') {
   return bare
 }
 
+const redirects = {
+  '/careers/current-openings': '/careers',
+  '/pages/current-openings.html': '/careers',
+}
+
 function cleanUrlsMiddleware(req, res, next) {
   const original = req.url || '/'
   const [pathPart, query = ''] = original.split('?')
   const path = normalizePath(pathPart)
   const qs = query ? `?${query}` : ''
+
+  if (redirects[path]) {
+    res.statusCode = 301
+    res.setHeader('Location', `${redirects[path]}${qs}`)
+    res.end()
+    return
+  }
 
   // Legacy → clean redirect
   const legacy = path.match(/^\/pages\/([a-z0-9-]+)\.html$/)

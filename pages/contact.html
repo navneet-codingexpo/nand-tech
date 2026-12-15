@@ -165,7 +165,7 @@
             <div class="ct-form-actions">
               <button class="btn btn-navy" type="submit">Send Message</button>
               <p class="ct-form-note">
-                By submitting, you agree to be contacted regarding this enquiry.
+                Submitting opens WhatsApp so you can send this enquiry to our team.
               </p>
             </div>
           </form>
@@ -232,11 +232,34 @@
     <script type="module" src="/src/page.js"></script>
     <script type="module">
       const topicSelect = document.getElementById('contact-topic')
+      const form = document.querySelector('.ct-form')
+      const WHATSAPP_NUMBER = '917303095509'
+
       document.querySelectorAll('.ct-topic').forEach((item) => {
         item.addEventListener('click', () => {
           const topic = item.getAttribute('data-topic')
           if (topicSelect && topic) topicSelect.value = topic
         })
+      })
+
+      form?.addEventListener('submit', (event) => {
+        event.preventDefault()
+        const data = new FormData(form)
+        const topicLabel = topicSelect?.selectedOptions?.[0]?.textContent?.trim() || ''
+        const lines = [
+          'Hello NATPL, I would like to enquire.',
+          '',
+          `Name: ${data.get('name') || ''}`,
+          `Phone: ${data.get('phone') || ''}`,
+          `Email: ${data.get('email') || ''}`,
+        ]
+        const organisation = String(data.get('organisation') || '').trim()
+        if (organisation) lines.push(`Organisation: ${organisation}`)
+        if (topicLabel) lines.push(`Enquiry Type: ${topicLabel}`)
+        lines.push('', `Message: ${data.get('message') || ''}`)
+
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`
+        window.location.assign(url)
       })
     </script>
   </body>
