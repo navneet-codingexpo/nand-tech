@@ -135,6 +135,8 @@ export function getHeaderHTML(activePath = '/') {
             <ul class="submenu">
               <li><a href="${p('video')}">Video</a></li>
               <li><a href="${p('brochures')}">Brochures</a></li>
+              <li><a href="${p('downloads')}">Downloads</a></li>
+              <li><a href="${p('blogs')}">Blogs</a></li>
             </ul>
           </li>
           <li><a class="${careersActive}" href="${p('careers')}">Careers</a></li>

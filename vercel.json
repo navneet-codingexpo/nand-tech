@@ -258,6 +258,21 @@
       "source": "/pages/downloads.html",
       "destination": "/resources/downloads",
       "permanent": true
+    },
+    {
+      "source": "/pages/blogs.html",
+      "destination": "/resources/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/pages/blog.html",
+      "destination": "/resources/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/resources/blog",
+      "destination": "/resources/blogs",
+      "permanent": true
     }
   ],
   "rewrites": [

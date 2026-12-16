@@ -67,6 +67,7 @@ export const routes = {
   video: '/resources/video',
   brochures: '/resources/brochures',
   downloads: '/resources/downloads',
+  blogs: '/resources/blogs',
 }
 
 /** @type {Record<string, string>} */
