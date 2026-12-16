@@ -66,12 +66,22 @@
     },
     {
       "source": "/pages/domestic-alkaline-water-ionizers.html",
-      "destination": "/products/water-products/domestic/alkaline-ionizers",
+      "destination": "/products/water-products/domestic",
       "permanent": true
     },
     {
       "source": "/pages/domestic-hydrogen-water.html",
-      "destination": "/products/water-products/domestic/hydrogen",
+      "destination": "/products/water-products/domestic",
+      "permanent": true
+    },
+    {
+      "source": "/products/water-products/domestic/alkaline-ionizers",
+      "destination": "/products/water-products/domestic",
+      "permanent": true
+    },
+    {
+      "source": "/products/water-products/domestic/hydrogen",
+      "destination": "/products/water-products/domestic",
       "permanent": true
     },
     {

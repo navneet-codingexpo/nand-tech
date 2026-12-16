@@ -59,13 +59,7 @@ export function getHeaderHTML(activePath = '/') {
               <li class="has-submenu">
                 <a href="${p('water-products')}">Water Products</a>
                 <ul class="submenu">
-                  <li class="has-submenu">
-                    <a href="${p('domestic-drinking-water-solution')}">Domestic Drinking Water Solution</a>
-                    <ul class="submenu">
-                      <li><a href="${p('domestic-alkaline-water-ionizers')}">Domestic Alkaline Water Ionizers</a></li>
-                      <li><a href="${p('domestic-hydrogen-water')}">Domestic Hydrogen Water</a></li>
-                    </ul>
-                  </li>
+                  <li><a href="${p('domestic-drinking-water-solution')}">Domestic Drinking Water Solution</a></li>
                   <li><a href="${p('commercial-drinking-water')}">Commercial Drinking Water</a></li>
                   <li><a href="${p('industrial-drinking-water')}">Industrial Drinking Water</a></li>
                 </ul>

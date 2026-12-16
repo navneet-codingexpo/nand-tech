@@ -18,8 +18,6 @@ export const routes = {
   // Products
   'water-products': '/products/water-products',
   'domestic-drinking-water-solution': '/products/water-products/domestic',
-  'domestic-alkaline-water-ionizers': '/products/water-products/domestic/alkaline-ionizers',
-  'domestic-hydrogen-water': '/products/water-products/domestic/hydrogen',
   'commercial-drinking-water': '/products/water-products/commercial',
   'industrial-drinking-water': '/products/water-products/industrial',
   'water-atm': '/products/water-atm',

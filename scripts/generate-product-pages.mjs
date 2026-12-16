@@ -54,57 +54,7 @@ const pages = [
     ],
     applications: ['Individual homes', 'Apartments', 'Residential societies', 'Small offices'],
     related: [
-      ['domestic-alkaline-water-ionizers', 'Alkaline Water Ionizers'],
-      ['domestic-hydrogen-water', 'Domestic Hydrogen Water'],
       ['water-products', 'All Water Products'],
-    ],
-  },
-  {
-    slug: 'domestic-alkaline-water-ionizers',
-    title: 'Domestic Alkaline Water Ionizers',
-    category: 'Water Products',
-    badge: 'Wellness Water',
-    lead: 'Alkaline water ionizer solutions that support healthier everyday hydration at home.',
-    image: '/images/product-water.webp',
-    imageAlt: 'Domestic alkaline water ionizer',
-    overview: [
-      'Alkaline ionizers help households access pH-balanced drinking water with mineral support as part of a daily wellness routine.',
-      'NATPL systems integrate purification with ionization so families get both cleanliness and preferred alkaline profiles.',
-    ],
-    features: [
-      ['pH selection', 'Adjustable alkaline levels for drinking preferences.'],
-      ['Purified feed water', 'Ionization paired with upstream purification for safer output.'],
-      ['Everyday convenience', 'Simple controls suited for kitchen use.'],
-      ['After-sales support', 'Guidance on filters, electrodes, and routine care.'],
-    ],
-    applications: ['Health-conscious homes', 'Wellness clinics', 'Premium residential projects'],
-    related: [
-      ['domestic-drinking-water-solution', 'Domestic Drinking Water'],
-      ['domestic-hydrogen-water', 'Domestic Hydrogen Water'],
-    ],
-  },
-  {
-    slug: 'domestic-hydrogen-water',
-    title: 'Domestic Hydrogen Water',
-    category: 'Water Products',
-    badge: 'Hydrogen Enrichment',
-    lead: 'Hydrogen-enriched water systems for domestic use with a focus on purity and wellness.',
-    image: '/images/product-water.webp',
-    imageAlt: 'Domestic hydrogen water system',
-    overview: [
-      'Hydrogen water systems enrich purified drinking water with molecular hydrogen for households seeking advanced hydration options.',
-      'We pair enrichment with reliable purification so hydrogen water remains clean, practical, and easy to integrate into daily use.',
-    ],
-    features: [
-      ['Purify then enrich', 'Hydrogen generation after core purification stages.'],
-      ['Home-ready operation', 'Quiet, compact systems for residential settings.'],
-      ['Consistent output', 'Designed for regular drinking and refill habits.'],
-      ['Support & training', 'Clear usage guidance for families and facility managers.'],
-    ],
-    applications: ['Premium homes', 'Wellness centres', 'Boutique hospitality'],
-    related: [
-      ['domestic-drinking-water-solution', 'Domestic Drinking Water'],
-      ['domestic-alkaline-water-ionizers', 'Alkaline Water Ionizers'],
     ],
   },
   {
